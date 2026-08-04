@@ -1,7 +1,6 @@
-- Olá meu nome é Lucas ou @Lukwkk 
+- Olá meu nome é Lucas ou Luka
 - Sou Brasileiro
 - Pronomes: Ele/dele
-- Tenho Inglês nivel intermediario
-- Eu estou interessado em colocar aqui os códigos e programas feitos por mim 
-- Eu estou apendendo Java, Python, C++, Html e CSS
+- Inglês nivel intermediario-avançado
+- Programo em Java, Python, C++
 - Se quiser contato comigo: lucascesarsd02@gmail.com
