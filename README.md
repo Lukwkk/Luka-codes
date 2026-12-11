@@ -1,6 +1,6 @@
-- Olá meu nome é Lucas ou Luka
+- Olá meu nome é Lucas 
 - Sou Brasileiro
 - Pronomes: Ele/dele
 - Inglês nivel intermediario-avançado
-- Programo em Java, Python, C++
-- Se quiser contato comigo: lucascesarsd02@gmail.com
+- Programo em Java, Python, C++, C##
+- Se quiser contato comigo: lucascesar0207@gmail.com
